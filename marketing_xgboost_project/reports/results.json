@@ -1,0 +1,121 @@
+{
+  "dataset": {
+    "n_rows": 41188,
+    "n_features_raw": 20,
+    "subscription_rate": 0.1127,
+    "train_rows": 32950,
+    "test_rows": 8238,
+    "scale_pos_weight": 7.88
+  },
+  "baseline": {
+    "accuracy": 0.8534,
+    "precision": 0.4021,
+    "recall": 0.6196,
+    "f1": 0.4877,
+    "roc_auc": 0.7955,
+    "pr_auc": 0.4701,
+    "threshold": 0.5
+  },
+  "tuned": {
+    "accuracy": 0.84,
+    "precision": 0.3795,
+    "recall": 0.6616,
+    "f1": 0.4823,
+    "roc_auc": 0.8158,
+    "pr_auc": 0.4852,
+    "threshold": 0.5
+  },
+  "grid_search": {
+    "best_cv_roc_auc": 0.797,
+    "best_params": {
+      "colsample_bytree": 0.8,
+      "learning_rate": 0.03,
+      "max_depth": 4,
+      "min_child_weight": 5,
+      "n_estimators": 300,
+      "subsample": 0.8
+    },
+    "n_fits": 120,
+    "seconds": 42.2
+  },
+  "business": {
+    "value_per_conversion": 80.0,
+    "cost_per_contact": 5.0,
+    "optimal_threshold": 0.375,
+    "profit_optimal": 43275.0,
+    "profit_call_everyone": 33050.0,
+    "profit_uplift": 10225.0,
+    "metrics_at_optimal": {
+      "accuracy": 0.7348,
+      "precision": 0.2649,
+      "recall": 0.7629,
+      "f1": 0.3932,
+      "roc_auc": 0.8158,
+      "pr_auc": 0.4852,
+      "threshold": 0.375
+    }
+  },
+  "shap_top_features": [
+    {
+      "feature": "num__nr.employed",
+      "mean_abs_shap": 0.4773
+    },
+    {
+      "feature": "num__emp.var.rate",
+      "mean_abs_shap": 0.199
+    },
+    {
+      "feature": "num__euribor3m",
+      "mean_abs_shap": 0.1632
+    },
+    {
+      "feature": "cat__contact_cellular",
+      "mean_abs_shap": 0.1345
+    },
+    {
+      "feature": "num__cons.conf.idx",
+      "mean_abs_shap": 0.109
+    },
+    {
+      "feature": "num__campaign",
+      "mean_abs_shap": 0.0703
+    },
+    {
+      "feature": "num__age",
+      "mean_abs_shap": 0.0658
+    },
+    {
+      "feature": "cat__poutcome_failure",
+      "mean_abs_shap": 0.0629
+    },
+    {
+      "feature": "num__cons.price.idx",
+      "mean_abs_shap": 0.0573
+    },
+    {
+      "feature": "cat__day_of_week_mon",
+      "mean_abs_shap": 0.0418
+    },
+    {
+      "feature": "num__pdays",
+      "mean_abs_shap": 0.0417
+    },
+    {
+      "feature": "num__was_contacted_before",
+      "mean_abs_shap": 0.0412
+    },
+    {
+      "feature": "cat__month_may",
+      "mean_abs_shap": 0.0339
+    },
+    {
+      "feature": "cat__default_no",
+      "mean_abs_shap": 0.0312
+    },
+    {
+      "feature": "cat__day_of_week_wed",
+      "mean_abs_shap": 0.0301
+    }
+  ],
+  "runtime_seconds": 45.0
+}
